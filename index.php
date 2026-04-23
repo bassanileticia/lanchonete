@@ -8,6 +8,8 @@
 </head>
 <body>
 
+<img class="logo" src="img/logo3.png" alt="" >
+
 <?php
 
 $lanches = [
@@ -33,35 +35,35 @@ echo "<ul>";
 
 foreach ($lanches as $item) {
     echo "<li>";
-    echo "<img src='" . $item['img'] . "' width='100'><br>";
+    echo "<img class='img-item' src='" . $item['img'] . "' width='100'><br>";
     echo "<strong>" . $item['nome'] . "</strong>";
     echo "<div class='preco'>R$ " . $item['preco'] . "</div>";
     echo "<button>Comprar</button>";
     echo "</li><br>";
 }
 
-echo "</ul><hr>";
+echo "</ul>";
 
 echo "<h2>Acompanhamentos</h2>";
 echo "<ul>";
 
 foreach ($acompanhamentos as $item) {
     echo "<li>";
-    echo "<img src='" . $item['img'] . "' width='100'><br>";
+    echo "<img class='img-item' src='" . $item['img'] . "' width='100'><br>";
     echo "<strong>" . $item['nome'] . "</strong>";
     echo "<div class='preco'>R$ " . $item['preco'] . "</div>";
     echo "<button>Comprar</button>";
     echo "</li><br>";
 }
 
-echo "</ul><hr>";
+echo "</ul>";
 
 echo "<h2>Refrigerantes</h2>";
 echo "<ul>";
 
 foreach ($refrigerantes as $item) {
     echo "<li>";
-    echo "<img src='" . $item['img'] . "' width='100'><br>";
+    echo "<img class='img-item' src='" . $item['img'] . "' width='100'><br>";
     echo "<strong>" . $item['nome'] . "</strong>";
     echo "<div class='preco'>R$ " . $item['preco'] . "</div>";
     echo "<button>Comprar</button>";
